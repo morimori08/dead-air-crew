@@ -1,7 +1,7 @@
 # DEAD AIR Crew — Midnight Broadcast Producer (Kiro Crew App)
 
 Companion Kiro Crew repository for **Kiroween 2026 — Bonus: Best Kiro Crew App ($1,000)**.
-Main application repo: `https://github.com/<your-github-id>/kiroween-2026-dead-air`
+Main application repo: `https://github.com/EitangoNoAkuma/kiroween-2026-dead-air`
 
 ## What It Does
 **DEAD AIR Crew** is an autonomous overnight broadcast producer designed for **Kiro Crew**:
