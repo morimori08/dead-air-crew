@@ -1,0 +1,33 @@
+{
+  "freqMHz": 98.5,
+  "callsign": "CREW-985",
+  "title": "Morning Autonomous Dispatch (DEAD AIR Crew)",
+  "urgencyLevel": "critical",
+  "djPersona": "Overnight Kiro Crew Producer",
+  "jingleNotes": [
+    440,
+    554.37,
+    659.25
+  ],
+  "generatedAt": "2026-11-28T10:22:02.551Z",
+  "items": [
+    {
+      "id": "crew-1",
+      "severity": "critical",
+      "headline": "Critical: Verify Kiroween 2026 submission deadline before Dec 5 07:00 JST",
+      "detail": "Collected overnight by DEAD AIR Crew from sample_todos.md."
+    },
+    {
+      "id": "crew-2",
+      "severity": "warning",
+      "headline": "Warning: Review slow query lag on production replica",
+      "detail": "Collected overnight by DEAD AIR Crew from sample_todos.md."
+    },
+    {
+      "id": "crew-3",
+      "severity": "info",
+      "headline": "Publish Dev.to article mentioning Kiroween 2026 hackathon",
+      "detail": "Collected overnight by DEAD AIR Crew from sample_todos.md."
+    }
+  ]
+}
